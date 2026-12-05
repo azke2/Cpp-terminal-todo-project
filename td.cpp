@@ -5,11 +5,11 @@
 using namespace std;
 
 void menu() {
-    cout << "\n=== TO-DO LÝST ===" << endl;
+    cout << "\n=== TO-DO LÃST ===" << endl;
     cout << "1. Gorev Ekle" << endl;
     cout << "2. Gorevleri Listele" << endl;
     cout << "3. Gorev Sil" << endl;
-    cout << "4. Cýkýs" << endl;
+    cout << "4. Cikis" << endl;
     cout << "Seciminiz: ";
 }
 
@@ -25,7 +25,7 @@ int main() {
         switch (secim) {
         case 1: {
             string gorev;
-            cout << "Eklemek istediðiniz gorevi yazýn: ";
+            cout << "Eklemek istediÃ°iniz gorevi yazÃ½n: ";
             getline(cin, gorev);
             todoList.push_back(gorev);
             cout << "Gorev eklendi.\n";
@@ -52,7 +52,7 @@ int main() {
                 cout << i + 1 << ". " << todoList[i] << endl;
             }
             int silIndex;
-            cout << "Silmek istediginiz gorevin numarasý: ";
+            cout << "Silmek istediginiz gorevin numarasÃ½: ";
             cin >> silIndex;
 
             if (silIndex >= 1 && silIndex <= todoList.size()) {
@@ -66,10 +66,10 @@ int main() {
             break;
         }
         case 4:
-            cout << "Programdan çýkýlýyor...\n";
+            cout << "Programdan Ã§Ã½kÃ½lÃ½yor...\n";
             return 0;
         default:
-            cout << "Gecersiz secim. Lütfen tekrar deneyin.\n";
+            cout << "Gecersiz secim. LÃ¼tfen tekrar deneyin.\n";
         }
     }
 
