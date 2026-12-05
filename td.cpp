@@ -66,7 +66,7 @@ int main() {
             break;
         }
         case 4:
-            cout << "Programdan çýkýlýyor...\n";
+            cout << "Programdan cıkılıyor...\n";
             return 0;
         default:
             cout << "Gecersiz secim. Lütfen tekrar deneyin.\n";
